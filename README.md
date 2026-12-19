@@ -20,6 +20,17 @@ again after standby or a restart, without going back into the camera's menu.
 A phone's GPS also delivers about one position per second. The board's
 receiver delivers ten.
 
+## Made for riding with two cameras
+
+A typical setup is a motorcycle with an Insta360 X5 for the 360° view and an
+Osmo Action in another mounting position. The board sits within reach and
+controls both: one click starts or stops both cameras, and both get 10 Hz
+GPS for the whole ride.
+
+You can also pair the board with your iPhone and control everything from the
+phone instead. The cameras still get their GPS from the board at 10 Hz; the
+phone only shows the status and sends the commands.
+
 ## What it does
 
 - GPS remote of the X5 and the Osmo together, each on its own Bluetooth link.
