@@ -1,0 +1,4 @@
+.pio/
+.vscode/
+backup/*.bin
+.DS_Store
